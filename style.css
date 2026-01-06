@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+    background-color: #fafafa;
+    color: #444;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #333;
+    text-decoration: none;
+}
+
+.container {
+    padding: 40px 8%;
+}
+
+.grid-produk {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.kartu-produk {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.kartu-produk:hover {
+    transform: translateY(-5px);
+}
+
+.kartu-produk img {
+    width: 100%;
+    height: 300px; /* Tinggi seragam untuk semua foto */
+    object-fit: cover;
+}
+
+.info-produk {
+    padding: 15px;
+    text-align: center;
+}
+
+.kategori {
+    font-size: 12px;
+    color: #999;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.harga {
+    font-weight: bold;
+    color: #d63031;
+    margin: 10px 0;
+}
+
+.btn-detail {
+    display: block;
+    padding: 10px;
+    background: #333;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+/* Detail Page */
+.detail-flex {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+    .detail-flex { grid-template-columns: 1fr; }
+}
